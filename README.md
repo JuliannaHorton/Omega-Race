@@ -1,6 +1,6 @@
 # Omega-Race
 
-This is a repository for a multiplayer version I made of the game Omega Race. I implementing a client-server networking system that enabled two separate game instances to communicate and exchange real-time gameplay data.
+This is a repository for a multiplayer version I made of the game Omega Race. I implementing a client-server networking system that enabled two separate game instances to communicate and exchange real-time gameplay data. The code in this repository is currently from the client-side, but the server-side will be uploaded soon. 
 
 The biggest challenge was maintaining synchronization between the two games, as player, bullet, and bomb positions and states constantly changed, requiring data to be updated in real-time. To combat this issue I applied networking techniques, such as client-side prediction with the goal of reducing latency and keeping gameplay states consistent between clients.
 
